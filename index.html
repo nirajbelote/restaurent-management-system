@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <title>Savoria | Modern Restaurant</title>
+    <!-- Use main.js which imports our css -->
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo">
+          <i class="fa-solid fa-utensils"></i> Savoria
+        </a>
+        <div class="nav-links">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#admin-login" class="nav-link">Admin</a>
+        </div>
+        <div class="nav-actions">
+          <div class="theme-toggle" id="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+          </div>
+          <a href="#cart" class="cart-btn">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-badge" id="cart-badge">0</span>
+          </a>
+        </div>
+        <div class="mobile-menu-btn" id="mobile-menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+      <!-- Mobile menu list -->
+      <div class="mobile-menu hidden" id="mobile-menu">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#menu" class="mobile-link">Menu</a>
+        <a href="#admin-login" class="mobile-link">Admin</a>
+      </div>
+    </nav>
+
+    <main id="app">
+      <!-- Pages will be dynamically rendered here based on hash -->
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3><i class="fa-solid fa-utensils"></i> Savoria</h3>
+          <p>Experience the taste of perfection. Premium dining at your fingertips.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Savoria. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Notification Toast Container -->
+    <div id="toast-container"></div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
